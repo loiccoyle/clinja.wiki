@@ -54,4 +54,4 @@ DYNAMIC_VARS['git_repo_name'] = get_git_repo_name(check_folders)
 ```
 
 ### See it in action
-[![asciicast](https://asciinema.org/a/VxTUUxQorO040HA0FB08EOyXZ.svg)](https://asciinema.org/a/VxTUUxQorO040HA0FB08EOyXZ)
+[![asciicast](https://asciinema.org/a/FZwCN7HoQD01d72orJKif8fD4.svg)](https://asciinema.org/a/FZwCN7HoQD01d72orJKif8fD4)
