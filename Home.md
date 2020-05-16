@@ -5,4 +5,4 @@
 </p>
 
 Some examples of what can be done using the **dynamic** source:
-* [git repo name](git-repo-name)
+* [git repo name](git-repository-name)
