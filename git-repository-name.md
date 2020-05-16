@@ -1,0 +1,1 @@
+Say you want to use the name of the git repository in your template.
