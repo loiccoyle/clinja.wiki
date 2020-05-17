@@ -6,3 +6,4 @@
 
 Some examples of what can be done using the **dynamic** source:
 * [git repo name](git-repository-name)
+* [python package name](python-package-name)
