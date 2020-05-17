@@ -19,3 +19,6 @@ import platform
 DYNAMIC_VARS['python_version'] = platform.python_version()
 DYNAMIC_VARS.update(platform.uname()._asdict())
 ```
+
+# See it in action
+[![asciicast](https://asciinema.org/a/vdUA0PQDgo8hUAPhdfapXFk8q.svg)](https://asciinema.org/a/vdUA0PQDgo8hUAPhdfapXFk8q)
